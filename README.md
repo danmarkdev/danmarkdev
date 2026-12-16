@@ -1,24 +1,14 @@
-# Hi, I'm Danmark Rosalejos 👋
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:434343&height=180&section=header&text=Hi%2C%20I%27m%20Danmark%20Rosalejos&fontColor=ffffff&fontSize=36" width="100%" alt="Hi, I'm Danmark Rosalejos" />
+
+</div>
 
 Web & Software Developer | Full-Stack Web Dev | AI Developer System | Computer Programming Student
 
-I'm a Computer Programming student at Technological University of the Philippines Manila with 2 years of experience in website development, web app development.
+I'm Computer Programming student at the Technological University of the Philippines Manila with 2 years of experience in website development, web app development, and AI systems.
 
-## ✨ Featured Projects
-
-### 🏥 [School Clinic Compliance & Records Management System](https://healthsync.hstn.me)
-Web-based capstone for digital clinic records and real-time communication.
-
-### 🎀 AI Companion and Quiz Platform
-AI chat with image generation and photo, PDF, and link reading.
-
-### 📄 [AI Resume Review & ATS Scoring System](https://resumeanalyzer.hstn.me/)
-Resume upload with ATS checks, keyword matching, and AI feedback.
-
-### 🤖 [Automated Cloud Database Keep-Alive System](https://danmarkdev.github.io/DanIoPing/)
-Daily health-check powered by Node.js and GitHub Actions.
-
-## 🧰 Tech Stack
+## 🧰 Technical stacks
 
 **Languages & Frameworks**
 
@@ -42,8 +32,9 @@ Daily health-check powered by Node.js and GitHub Actions.
 
 ## 🚀 Experience & Highlights
 
-- 2 years of development experience
-- Full-stack development.
+- 2 years of web and web app development
+- Full-stack development and deployment
+- AI Developer System
 
 ## 📫 Contact
 
@@ -51,3 +42,5 @@ Daily health-check powered by Node.js and GitHub Actions.
 - GitHub: [@DanmarkDev](https://github.com/DanmarkDev)
 - LinkedIn: [Danmark Rosalejos](https://www.linkedin.com/in/danmark-rosalejos-2b89503b1/)
 - Discord: dandevcodex
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:434343&height=90&section=footer" width="100%" alt="" />
