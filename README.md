@@ -8,7 +8,7 @@ Web & Software Developer | Full-Stack Web Dev | AI Developer System | Computer P
 
 I'm Computer Programming student at the Technological University of the Philippines Manila with 2 years of experience in website development, web app development, and AI systems.
 
-## 🧰 Technical stacks
+## Technical stacks
 
 **Languages & Frameworks**
 
@@ -30,13 +30,13 @@ I'm Computer Programming student at the Technological University of the Philippi
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white) ![InfinityFree](https://img.shields.io/badge/InfinityFree-2F7DE1?style=flat-square) ![AeonFree](https://img.shields.io/badge/AeonFree-333333?style=flat-square)
 
-## 🚀 Experience & Highlights
+## Experience & Highlights
 
 - 2 years of web and web app development
 - Full-stack development and deployment
 - AI Developer System
 
-## 📫 Contact
+## 📫 Contacts
 
 - Portfolio: [drosalejos.vercel.app](https://drosalejos.vercel.app/)
 - GitHub: [@DanmarkDev](https://github.com/DanmarkDev)
