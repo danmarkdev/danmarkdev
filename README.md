@@ -6,7 +6,7 @@
 
 Web & Software Developer | Full-Stack Dev | AI Developer System | Computer Programming Student
 
-I'm a Computer Programming student at the Technological University of the Philippines Manila with 2 years of experience in website development, web app development, and AI systems.
+I'm a Computer Programming student at the Technological University of the Philippines Manila with 3 years of experience in website development, web app development, and AI systems.
 
 ## Technical stacks
 
@@ -32,7 +32,7 @@ I'm a Computer Programming student at the Technological University of the Philip
 
 ## Experience & Highlights
 
-- 2 years of development experience
+- 3 years of development experience
 - Full-stack development
 - AI Developer System
 
