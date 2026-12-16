@@ -36,7 +36,7 @@ I'm a Computer Programming student at the Technological University of the Philip
 - Full-stack development
 - AI Developer System
 
-## 📫 Contacts
+## Contacts
 
 - Portfolio: [drosalejos.vercel.app](https://drosalejos.vercel.app/)
 - GitHub: [@DanmarkDev](https://github.com/DanmarkDev)
