@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=180&section=header&text=Hi%2C%20I%27m%20Danmark%20Rosalejos&fontColor=ffffff&fontSize=36" width="100%" alt="Hi, I'm Danmark Rosalejos" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=180&section=header&text=Hi%2C%20I%27m%20Danmark%20Rosalejos&fontColor=ffffff&fontSize=36" width="100%" alt="Danmark Rosalejos" />
 
 </div>
 
